@@ -1,0 +1,38 @@
+cat > $PREFIX/etc/bash.bashrc << 'EOF'
+LAVENDER='\033[38;5;183m'
+PURPLE='\033[0;35m'
+NC='\033[38;5;183m'
+printf '\033[38;5;183m'
+PS1="\[${LAVENDER}\]┌─\[${PURPLE}\](Nex-Core)\n\[${LAVENDER}\]└─\[${PURPLE}\]\\$ \[${LAVENDER}\]"
+alias ls='ls --color=never'; alias grep='grep --color=never'; alias npm='npm --no-color'; alias node='node --no-color'
+export FORCE_COLOR=0 NO_COLOR=1 CLICOLOR=0
+clear
+echo -e "${LAVENDER}═══════════════════════════════════════════════════════════════${NC}"
+echo -e "${PURPLE}"
+echo "███╗░░██╗███████╗██╗░░██╗"
+echo "████╗░██║██╔════╝╚██╗██╔╝"
+echo "██╔██╗██║█████╗░░░╚███╔╝░"
+echo "██║╚████║██╔══╝░░░██╔██╗░"
+echo "██║░╚███║███████╗██╔╝╚██╗"
+echo "╚═╝░░╚══╝╚══════╝╚═╝░░╚═╝"
+echo -e "${LAVENDER}"
+echo "░█████╗░░█████╗░██████╗░███████╗"
+echo "██╔══██╗██╔══██╗██╔══██╗██╔════╝"
+echo "██║░░╚═╝██║░░██║██████╔╝█████╗░░"
+echo "██║░░██╗██║░░██║██╔══██╗██╔══╝░░"
+echo "╚█████╔╝╚█████╔╝██║░░██║███████╗"
+echo "░╚════╝░░╚════╝░╚═╝░░╚═╝╚══════╝"
+echo -e "${PURPLE}"
+echo "═══════════════════════════════════════════════════════════════"
+echo -e "${NC}"
+echo -e "${LAVENDER}╔════════════════════════════╗"
+echo -e "${LAVENDER}║      NEX-CORE V2           ║"
+echo -e "${LAVENDER}║      We Need Peace         ║"
+echo -e "${LAVENDER}╚════════════════════════════╝"
+echo -e "${LAVENDER}─────────────────────────────────"
+echo -e "${LAVENDER}  system ready (Created By Nex-Core)"
+echo -e "${LAVENDER}  user: $(whoami)"
+echo -e "${LAVENDER}  theme: LAVENDER + PURPLE"
+echo -e "${LAVENDER}─────────────────────────────────"
+trap 'printf "\033[38;5;183m"' DEBUG
+EOF

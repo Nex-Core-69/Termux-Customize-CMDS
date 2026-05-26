@@ -1,0 +1,38 @@
+cat > $PREFIX/etc/bash.bashrc << 'EOF'
+SKYBLUE='\033[38;5;117m'
+SILVER='\033[38;5;250m'
+NC='\033[38;5;117m'
+printf '\033[38;5;117m'
+PS1="\[${SKYBLUE}\]┌─\[${SILVER}\](Nex-Core)\n\[${SKYBLUE}\]└─\[${SILVER}\]\\$ \[${SKYBLUE}\]"
+alias ls='ls --color=never'; alias grep='grep --color=never'; alias npm='npm --no-color'; alias node='node --no-color'
+export FORCE_COLOR=0 NO_COLOR=1 CLICOLOR=0
+clear
+echo -e "${SKYBLUE}═══════════════════════════════════════════════════════════════${NC}"
+echo -e "${SILVER}"
+echo "███╗░░██╗███████╗██╗░░██╗"
+echo "████╗░██║██╔════╝╚██╗██╔╝"
+echo "██╔██╗██║█████╗░░░╚███╔╝░"
+echo "██║╚████║██╔══╝░░░██╔██╗░"
+echo "██║░╚███║███████╗██╔╝╚██╗"
+echo "╚═╝░░╚══╝╚══════╝╚═╝░░╚═╝"
+echo -e "${SKYBLUE}"
+echo "░█████╗░░█████╗░██████╗░███████╗"
+echo "██╔══██╗██╔══██╗██╔══██╗██╔════╝"
+echo "██║░░╚═╝██║░░██║██████╔╝█████╗░░"
+echo "██║░░██╗██║░░██║██╔══██╗██╔══╝░░"
+echo "╚█████╔╝╚█████╔╝██║░░██║███████╗"
+echo "░╚════╝░░╚════╝░╚═╝░░╚═╝╚══════╝"
+echo -e "${SILVER}"
+echo "═══════════════════════════════════════════════════════════════"
+echo -e "${NC}"
+echo -e "${SKYBLUE}╔════════════════════════════╗"
+echo -e "${SKYBLUE}║      NEX-CORE V2           ║"
+echo -e "${SKYBLUE}║      We Need Peace         ║"
+echo -e "${SKYBLUE}╚════════════════════════════╝"
+echo -e "${SKYBLUE}─────────────────────────────────"
+echo -e "${SKYBLUE}  system ready (Created By Nex-Core)"
+echo -e "${SKYBLUE}  user: $(whoami)"
+echo -e "${SKYBLUE}  theme: SKY BLUE + SILVER"
+echo -e "${SKYBLUE}─────────────────────────────────"
+trap 'printf "\033[38;5;117m"' DEBUG
+EOF

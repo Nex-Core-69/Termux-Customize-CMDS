@@ -1,0 +1,38 @@
+cat > $PREFIX/etc/bash.bashrc << 'EOF'
+EBLUE='\033[38;5;45m'
+WHITE='\033[1;37m'
+NC='\033[38;5;45m'
+printf '\033[38;5;45m'
+PS1="\[${EBLUE}\]┌─\[${WHITE}\](Nex-Core)\n\[${EBLUE}\]└─\[${WHITE}\]\\$ \[${EBLUE}\]"
+alias ls='ls --color=never'; alias grep='grep --color=never'; alias npm='npm --no-color'; alias node='node --no-color'
+export FORCE_COLOR=0 NO_COLOR=1 CLICOLOR=0
+clear
+echo -e "${EBLUE}═══════════════════════════════════════════════════════════════${NC}"
+echo -e "${WHITE}"
+echo "███╗░░██╗███████╗██╗░░██╗"
+echo "████╗░██║██╔════╝╚██╗██╔╝"
+echo "██╔██╗██║█████╗░░░╚███╔╝░"
+echo "██║╚████║██╔══╝░░░██╔██╗░"
+echo "██║░╚███║███████╗██╔╝╚██╗"
+echo "╚═╝░░╚══╝╚══════╝╚═╝░░╚═╝"
+echo -e "${EBLUE}"
+echo "░█████╗░░█████╗░██████╗░███████╗"
+echo "██╔══██╗██╔══██╗██╔══██╗██╔════╝"
+echo "██║░░╚═╝██║░░██║██████╔╝█████╗░░"
+echo "██║░░██╗██║░░██║██╔══██╗██╔══╝░░"
+echo "╚█████╔╝╚█████╔╝██║░░██║███████╗"
+echo "░╚════╝░░╚════╝░╚═╝░░╚═╝╚══════╝"
+echo -e "${WHITE}"
+echo "═══════════════════════════════════════════════════════════════"
+echo -e "${NC}"
+echo -e "${EBLUE}╔════════════════════════════╗"
+echo -e "${EBLUE}║      NEX-CORE V2           ║"
+echo -e "${EBLUE}║      We Need Peace         ║"
+echo -e "${EBLUE}╚════════════════════════════╝"
+echo -e "${EBLUE}─────────────────────────────────"
+echo -e "${EBLUE}  system ready (Created By Nex-Core)"
+echo -e "${EBLUE}  user: $(whoami)"
+echo -e "${EBLUE}  theme: ELECTRIC BLUE + WHITE"
+echo -e "${EBLUE}─────────────────────────────────"
+trap 'printf "\033[38;5;45m"' DEBUG
+EOF
